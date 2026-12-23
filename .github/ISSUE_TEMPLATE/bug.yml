@@ -7,8 +7,8 @@ body:
     attributes:
       label: Edition
       options:
-        - MothLinuxServer
-        - Moth OS
+        - MarderLinuxServer
+        - MarderLinuxOS
         - Not sure
     validations:
       required: true
