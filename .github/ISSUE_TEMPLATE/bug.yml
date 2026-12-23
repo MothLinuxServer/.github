@@ -1,0 +1,30 @@
+name: Problem
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - MothLinuxServer
+        - Moth OS
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include the command you ran and the first error you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: hardware
+    attributes:
+      label: Computer or virtual machine
+      placeholder: ThinkPad T480, QEMU, Raspberry Pi 5

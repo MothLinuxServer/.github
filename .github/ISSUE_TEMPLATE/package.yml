@@ -1,0 +1,20 @@
+name: Package request
+description: Ask for a program that is missing
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of the program
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: What do you need it for?
