@@ -9,7 +9,7 @@ We are building an independent Linux distribution for servers and everyday PCs. 
 
 Both share one base with glibc, systemd and our own package manager, emperor.
 
-[Server](https://github.com/MarderLinux/MarderLinuxServer) · [Desktop](https://github.com/MarderLinux/MarderLinuxDesktop) · [emperor](https://github.com/MarderLinux/emperor) · [Design](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/design.md) · [Report an issue](https://github.com/MarderLinux/MarderLinuxServer/issues)
+[Server](https://github.com/MarderLinux/MarderLinuxServer) · [Desktop](https://github.com/MarderLinux/MarderLinuxDesktop) · [emperor](https://github.com/MarderLinux/emperor) · [Packages](https://github.com/MarderLinux/packages) · [Design](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/design.md) · [Report an issue](https://github.com/MarderLinux/MarderLinuxServer/issues)
 
 ## Status
 
