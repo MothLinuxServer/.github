@@ -2,6 +2,8 @@
 
 We are building an independent Linux distribution for servers and everyday PCs. Every package comes from its original source and our own recipes, and you install it ready-made.
 
+![The light design of MarderLinuxOS](https://raw.githubusercontent.com/MarderLinux/MarderLinuxDesktop/main/images/light.jpg)
+
 - **MarderLinuxOS** is the edition for desktop PCs and laptops: everyday use, gaming and programming.
 - **MarderLinuxServer** is the edition for servers: web, game servers, containers and storage at home.
 
