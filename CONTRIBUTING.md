@@ -18,6 +18,7 @@ Do not report security problems in a public issue. [SECURITY.md](SECURITY.md) ex
 ## Recipes
 
 - Use the original source of the project, over https, with its SHA-256 checksum. Compare the file with a second place that does not depend on the first, for example the checksum in Gentoo, Fedora or Alpine.
+- Raise `release` when the package changes but its version does not. A published file never changes.
 - Install only into the directory given as `$1`.
 - Do not assume a processor type.
 - Put software that is not free into its own, clearly marked package.
