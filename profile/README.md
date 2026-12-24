@@ -11,7 +11,7 @@ Both share one base with glibc, systemd and our own package manager, emperor.
 
 ## Status
 
-Early development: there is nothing to install yet. The [roadmap](https://github.com/MarderLinux/MarderLinuxServer#roadmap) shows the current state.
+Early development. Both editions install and start in virtual machines, and the packages are online. An image to download is not public yet. The [roadmap](https://github.com/MarderLinux/MarderLinuxServer#roadmap) shows the current state.
 
 ## Origin
 
