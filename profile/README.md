@@ -4,12 +4,12 @@ We are building an independent Linux distribution for servers and everyday PCs. 
 
 ![The light design of MarderLinuxOS](https://raw.githubusercontent.com/MarderLinux/MarderLinuxDesktop/main/images/light.jpg)
 
-- **MarderLinuxOS** is the edition for desktop PCs and laptops: everyday use, gaming and programming.
+- **MarderLinuxOS** is the edition for desktop PCs and laptops: everyday use, gaming and programming. Old computers and tablets get the light desktop.
 - **MarderLinuxServer** is the edition for servers: web, game servers, containers and storage at home.
 
 Both share one base with glibc, systemd and our own package manager, emperor.
 
-[Server](https://github.com/MarderLinux/MarderLinuxServer) · [Desktop](https://github.com/MarderLinux/MarderLinuxDesktop) · [emperor](https://github.com/MarderLinux/emperor) · [Packages](https://github.com/MarderLinux/packages) · [Programs](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/programs/README.md) · [Design](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/design.md) · [Report an issue](https://github.com/MarderLinux/MarderLinuxServer/issues)
+[Server](https://github.com/MarderLinux/MarderLinuxServer) · [Desktop](https://github.com/MarderLinux/MarderLinuxDesktop) · [Light](https://github.com/MarderLinux/MarderLinuxLight) · [emperor](https://github.com/MarderLinux/emperor) · [Packages](https://github.com/MarderLinux/packages) · [Programs](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/programs/README.md) · [Design](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/design.md) · [Report an issue](https://github.com/MarderLinux/MarderLinuxServer/issues)
 
 ## Status
 
